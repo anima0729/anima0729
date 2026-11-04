@@ -40,7 +40,7 @@
 - **`IJCAI` [BankTweak: Adversarial Attack against Multi-Object Trackers by Manipulating Feature Banks](https://www.ijcai.org/proceedings/2025/206), [[code]](https://github.com/woozee-hub/BankTweak) IJCAI 2025**
 - **`RTSS` [CF-DETR: Coarse-to-Fine Transformer for Real-Time Object Detection](https://arxiv.org/abs/2505.23317), IEEE RTSS 2025**
 - **`AAAI` [Timestep-Compressed Attack on Spiking Neural Networks through Timestep-Level Backpropagation](http://arxiv.org/abs/2508.13812), [[code]](https://github.com/anima0729/TCA) AAAI 2026**
-- **`DAC` [Adaptive Spiking Neural Networks for Real-Time Multi-Object Detection Tasks](https://arxiv.org/abs/2501.18412), DAC 2026**
+- **`DAC` [Adaptive Spiking Neural Networks for Real-Time Multi-Object Detection Tasks](https://dl.acm.org/doi/10.1145/3770743.3804064), DAC 2026**
 - **`Arxiv` [AT-SNN: Adaptive Tokens for Vision Transformer on Spiking Neural Network](https://arxiv.org/abs/2408.12293), Arxiv**
 - **`Arxiv` [STAS: Spatio-Temporal Adaptive Computation Time for Spiking Transformers](http://arxiv.org/abs/2508.14138), Arxiv**
 - **`Arxiv` [Zero2Text: Zero-Training Cross-Domain Inversion Attacks on Textual Embeddings](https://arxiv.org/abs/2602.01757), Arxiv**
